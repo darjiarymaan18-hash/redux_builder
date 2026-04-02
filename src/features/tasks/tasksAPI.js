@@ -1,0 +1,18 @@
+export const fetchTasksAPI = () => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve([
+        { id: 1, text: "Learn React" },
+        { id: 2, text: "Learn Redux" },
+      ]);
+    }, 2000);
+  });
+}; 
+
+
+
+
+
+
+
+
